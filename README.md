@@ -1,7 +1,7 @@
 # API Catálogo
 
 <p align="center">
-  <img src="assets/screenshot.png" alt="API Catálogo" width="500">
+  <img src="ApiCatalogo/assets/screenshot.png" alt="API Catálogo" width="500">
 </p>
 
 API REST para gerenciamento de um catálogo de produtos e categorias, desenvolvida com **ASP.NET Core 8**, **Entity Framework Core** e **MySQL**. Conta com autenticação via **JWT + Refresh Token**, autorização baseada em **roles e policies** com ASP.NET Core Identity, paginação, filtros e atualização parcial com **JSON Patch**.
